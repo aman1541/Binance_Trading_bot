@@ -1,0 +1,7 @@
+python-binance==1.0.16
+pandas
+numpy
+pytz
+aiohttp
+uvicorn
+websockets
